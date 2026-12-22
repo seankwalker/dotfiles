@@ -55,7 +55,6 @@ nnoremap <leader>t :echo tsuquyomi#hint()<cr>
 nnoremap <leader>[ :TsuReferences<cr>
 nnoremap <leader>] :TsuImplementation<cr>
 nnoremap <leader>c :TsuGeterr<cr>
-nnoremap <leader>C :Copilot<cr>
 
 " LeaderF
 let g:Lf_ShowDevIcons = 0
